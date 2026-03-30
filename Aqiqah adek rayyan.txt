@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Aqiqah</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #ffffff, #f3f6fb);
+        text-align: center;
+        color: #333;
+    }
+    .container {
+        padding: 30px 20px;
+        max-width: 500px;
+        margin: auto;
+    }
+    h1 {
+        color: #d62828;
+        font-size: 28px;
+    }
+    h2 {
+        margin-top: 10px;
+        font-size: 22px;
+    }
+    p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        margin-top: 20px;
+    }
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 20px;
+        background: #d62828;
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Undangan Aqiqah</h1>
+    <p>Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara Aqiqah putra/putri kami</p>
+
+    <div class="card">
+        <h2>👶 Razka Muhammad Elfathan</h2>
+        <p>Putra/Putri dari</p>
+        <p><b>Ahmad Maulana & Ayuwandira</b></p>
+    </div>
+
+    <div class="card">
+        <h2>📅 Detail Acara</h2>
+        <p><b>Hari/Tanggal:</b> Kamis, 02 April 2026</p>
+        <p><b>Waktu:</b> 10.00 - Selesai</p>
+        <p><b>Lokasi:</b> Jalan Budaya No.7 Manding</p>
+    </div>
+
+    <a class="btn" href="https://maps.google.com" target="_blank">📍 Lihat Lokasi</a>
+
+    <div class="card">
+        <p>Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
+        <p><b>Terima kasih</b></p>
+    </div>
+
+</div>
+
+</body>
+</html>
